@@ -1,5 +1,6 @@
 .env
 node_modules/
 classroom/
+Relationships/Models\
 notesForDatabaseRelationships.md
 notesForMajorProject.md
