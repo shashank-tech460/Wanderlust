@@ -1,0 +1,15 @@
+<% if(successMsg && successMsg.length){%>
+    <!-- successMsg is initially an empty array so if there is no value in it it will go empty on screen at top.so we have to check successMsg.length means if value exists in it or not-->
+    <div class="alert alert-success alert-dismissible fade show col-6 offset-3" role="alert">
+        <%= successMsg %>
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+    <%}%>
+
+    <% if(errorMsg && errorMsg.length){%>
+    <!-- successMsg is initially an empty array so if there is no value in it it will go empty on screen at top.so we have to check successMsg.length means if value exists in it or not-->
+    <div class="alert alert-danger alert-dismissible fade show col-6 offset-3" role="alert">
+        <%= errorMsg %>
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+    <%}%>   
